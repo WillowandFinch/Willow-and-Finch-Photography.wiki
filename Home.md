@@ -1,6 +1,5 @@
-`<h1>Your Perfect Choice in <a href="http://willowandfinchphotography.com/">Willow and Finch Photograph 	affordable wedding</a> Wedding Photography</h1><img class='aligncenter' style='display: block;margin-left:auto;margin-right:auto;' src="http://willowandfinchphotography.com/wp-content/uploads/2017/01/1-6-6-683x1024.jpg" width="605" />
-
-<p>Congratulations, you are looking ahead to planning to your wedding ceremony day: the clothes you will be carrying, the meals, the wedding entourage, the ring and the vows but there's one important characteristic for the success of your wedding day.</p>
+`<h1>Your Perfect Choice in Wedding Photography</h1>
+<p>Congratulations, <a href="http://willowandfinchphotography.com/">Willow and Finch Photograph 	affordable wedding</a> you are looking ahead to planning to your wedding ceremony day: the clothes you will be carrying, the meals, the wedding entourage, the ring and the vows but there's one important characteristic for the success of your wedding day.</p>
 
 <p>That is the photographer you appoint to capture the reminiscences of your wedding ceremony day on movie so that you could view them sooner or later. Whether or not you simply want fundamental wedding photographs or an entire wedding ceremony video and marriage ceremony pictures bundle it pays to choose properly.</p>
 
@@ -13,6 +12,8 @@
 <p>This basic wedding ceremony photography package deal is pretty economical but it's a good idea to complement it by asking your friends to fetch their very own cameras to take more photographs. Obviously a higher priced wedding ceremony pictures bundle could have more photographers on hand on your marriage ceremony day so you'll have many more photographs taken.</p>
 
 <p>Compared to the easy marriage ceremony pictures service which may solely provide you with few prints and fewer photographers in your wedding day, <a href="http://willowandfinchphotography.com/">family portraits brisbane prices</a> a excessive finish service should offer a multimedia video report of your big day with a few photographers and a videographer as effectively.</p>
+
+<img class='aligncenter' style='display: block;margin-left:auto;margin-right:auto;' src="http://willowandfinchphotography.com/wp-content/uploads/2017/01/1-6-6-683x1024.jpg" width="605" />
 
 <p>The next-priced package can even add in prenuptial or engagement pictures taken weeks or months earlier than your wedding day. This sort of marriage ceremony photography bundle may even embody a slide present of the pictures to be shown during the reception. To supply even more memories of the special occasion some photographers will take images of occasions occurring at the same time.</p>
 
